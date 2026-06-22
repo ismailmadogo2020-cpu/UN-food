@@ -2,7 +2,7 @@ function App() {
   return (
     <div>
       <h1>
-        The UN Food Program will be soon coming to
+        The WFP Food Program will be soon coming to
       </h1>
     </div>
   )
